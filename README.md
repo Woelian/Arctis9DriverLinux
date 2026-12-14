@@ -14,6 +14,30 @@ GTK4/libadwaita app built on PipeWire.*
 
 ![Вікно програми](docs/screenshot.png)
 
+## English
+
+Arctis 9 for Linux is a GTK4/libadwaita app for the SteelSeries Arctis 9 USB
+headset. It shows the battery level and controls everything the headset
+supports itself (sidetone, auto power-off), plus a system-wide 10-band EQ,
+virtual 7.1 surround and dynamic-range compression through PipeWire — no
+Windows or SteelSeries GG required.
+
+Fedora:
+
+```bash
+sudo dnf install python3-gobject gtk4 libadwaita pipewire wireplumber ladspa-swh-plugins
+git clone https://github.com/Woelian/Arctis9DriverLinux.git
+cd Arctis9DriverLinux
+./install.sh        # menu entry + udev rule; asks for your password
+./arctis9-settings  # or launch "Arctis 9" from the app grid
+```
+
+The equalizer, surround and compressor run in a `systemd --user` service bound
+to the receiver, so they keep working after the window is closed. DTS
+Headphone:X itself is a Windows-only driver; the virtual 7.1 convolves the
+channels with a DTS HRIR from HeSuVi. See the Ukrainian sections below for
+details, wiring and limitations.
+
 ## Що вміє
 
 | Налаштування | Де виконується | Стан |
