@@ -1,6 +1,6 @@
 # Arctis 9 для Linux
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 **SteelSeries Arctis 9 на Linux:** заряд, 10-смуговий еквалайзер із пресетами й
 профілями, віртуальний об'ємний звук 7.1, динамічний діапазон, гучність
@@ -190,6 +190,6 @@ sudo udevadm control --reload
 
 ## Ліцензія
 
-Код — MIT (див. [LICENSE](LICENSE)). Файл HRIR для об'ємного звуку
+Код — GPL-3.0 (див. [LICENSE](LICENSE)). Файл HRIR для об'ємного звуку
 завантажується зі стороннього репозиторію і не входить до цього проєкту; його
 права належать власникам DTS/SteelSeries.
