@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Arctis 9
+GenericName=Headset Settings
+Comment=Заряд і налаштування навушників SteelSeries Arctis 9
+Exec=arctis9-settings
+Icon=local.Arctis9
+Terminal=false
+StartupNotify=true
+Categories=Settings;HardwareSettings;
+Keywords=arctis;steelseries;headset;battery;equalizer;навушники;

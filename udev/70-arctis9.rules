@@ -1,0 +1,3 @@
+# Доступ активного користувача до керівного HID-інтерфейсу приймача SteelSeries Arctis 9.
+# Потрібен для самопрослуховування мікрофона й таймера автовимкнення.
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="12c2", TAG+="uaccess"

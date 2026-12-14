@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import sys
+
+from arctis9.app import main
+
+sys.exit(main())
